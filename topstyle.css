@@ -1,0 +1,120 @@
+:root {
+    --Azul-Vibrante: #3B82F6;
+    --Cinza-Meio-Escuro: #1E252D;
+    --Cinza-Claro: #8C99A6;
+    --Quase-Branco: #F4F6F8;
+    --Cinza-Meio-Azul: #2B3A4A;
+}
+
+/* ------------------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------------- */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--Cinza-Meio-Escuro);
+}
+
+/* ------------------------------- */
+.header {
+    position: sticky;
+    top: 0;
+    background-color: var(--Quase-Branco);
+    z-index: 100;
+    border-bottom: 1px solid var(--Cinza-Claro);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 24px;
+    align-items: center;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ------------------------------- */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--Cinza-Meio-Escuro);
+    text-decoration: none;
+}
+
+.logo img {
+    width: 80px;
+}
+
+/* ------------------------------- */
+.nav {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--Cinza-Meio-Escuro);
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 16px;
+    padding: 8px 0px;
+    white-space: nowrap;
+}
+
+.nav a:hover {
+    color: var(--Azul-Vibrante);
+}
+
+/* ------------------------------- */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* ------------------------------- */
+.btn {
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.btn-entrar {
+    background-color: var(--Quase-Branco);
+    color: var(--Cinza-Meio-Escuro);
+    border: 1px solid var(--Cinza-Claro);
+}
+
+.btn-entrar:hover {
+    background-color: var(--Cinza-Meio-Azul);
+    color: var(--Quase-Branco);
+}
+
+/* ------------------------------- */
+.btn-cadastrar {
+    background-color: var(--Azul-Vibrante);
+    color: var(--Quase-Branco);
+    border: 1px solid var(--Azul-Vibrante);
+}
+
+.btn-cadastrar:hover {
+    background-color: var(--Cinza-Meio-Azul);
+    color: var(--Quase-Branco);
+}
